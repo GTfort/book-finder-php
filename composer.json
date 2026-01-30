@@ -1,0 +1,27 @@
+{
+  "name": "book-finder/book-finder-php",
+  "description": "Book Finder App with PHP Backend",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Fortune Itode",
+      "email": "Fortune.nwuneke@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "BookFinder\\": "includes/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

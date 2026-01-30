@@ -1,0 +1,164 @@
+/* PHP-specific additions to the previous CSS */
+
+.php-badge {
+  background: linear-gradient(135deg, #777bb4 0%, #4f5b93 100%);
+  color: white;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.7em;
+  margin-left: 10px;
+  vertical-align: middle;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.results-stats {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.search-time {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.tech-badge {
+  display: inline-block;
+  background: #f1f8ff;
+  color: #0366d6;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin: 0 5px;
+  border: 1px solid #d1e5ff;
+  font-family: "Courier New", monospace;
+}
+
+.footer-tech {
+  margin: 10px 0;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.api-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.api-info code {
+  background: #e9ecef;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  color: #d63384;
+}
+
+.api-info ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.api-info li {
+  margin-bottom: 5px;
+}
+
+/* PHP session info for debugging (only shown in development) */
+.php-debug {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  z-index: 1000;
+  max-width: 300px;
+  display: none; /* Hidden by default, can be enabled for debugging */
+}
+
+/* Loading animation for PHP processing */
+.php-loading {
+  position: relative;
+}
+
+.php-loading::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+/* Responsive adjustments for PHP version */
+@media (max-width: 768px) {
+  .results-stats {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .tech-badge {
+    display: block;
+    margin: 5px 0;
+    width: fit-content;
+  }
+}
+
+/* Error message styling */
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border: 1px solid #f5c6cb;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Success message */
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border: 1px solid #c3e6cb;
+}
+
+/* Info message */
+.info-message {
+  background: #d1ecf1;
+  color: #0c5460;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border: 1px solid #bee5eb;
+}

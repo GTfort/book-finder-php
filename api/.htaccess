@@ -1,0 +1,12 @@
+# Deny direct access to PHP files in API directory
+<Files "*.php">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+</Files>
+
+# Allow access only through index.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^books\.php$ - [L]
+</IfModule>
